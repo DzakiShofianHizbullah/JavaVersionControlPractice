@@ -16,7 +16,7 @@ public class Main {
         if (userInput.equals(username) && passInput.equals(password)) {
             System.out.println("Login berhasil! Selamat datang, " + username + ".");
         } else {
-            System.out.println("Login gagal! Username atau password salah.");
+            System.out.println("Login gak berhasil!.");
         }
 
         input.close();
